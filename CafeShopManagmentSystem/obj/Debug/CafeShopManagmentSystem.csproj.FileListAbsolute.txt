@@ -1,0 +1,12 @@
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.csproj.AssemblyReference.cache
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.Form1.resources
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.csproj.GenerateResource.cache
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\bin\Debug\CafeShopManagmentSystem.exe.config
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\bin\Debug\CafeShopManagmentSystem.exe
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\bin\Debug\CafeShopManagmentSystem.pdb
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.Properties.Resources.resources
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.exe
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.pdb
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.exe.config
+C:\Users\gabym\OneDrive\Imagens\Documentos\Course\CafeShopManagmentSystem\CafeShopManagmentSystem\obj\Debug\CafeShopManagmentSystem.RegisterForm.resources
