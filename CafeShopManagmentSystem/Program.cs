@@ -8,6 +8,7 @@ namespace CafeShopManagmentSystem
 {
     internal static class Program
     {
+        /// COMENTÁRIO NOVO
         /// <summary>
         /// Ponto de entrada principal para o aplicativo.
         /// </summary>
